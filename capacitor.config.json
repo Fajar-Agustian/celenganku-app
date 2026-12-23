@@ -1,0 +1,9 @@
+{
+  "appId": "id.belajar.celenganku",
+  "appName": "Celenganku",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_celengan", "iconColor": "#BE285F" },
+    "SystemBars": { "insetsHandling": "css", "style": "DEFAULT" }
+  }
+}

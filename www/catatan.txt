@@ -1,0 +1,3 @@
+- Foto bisa diatur dulu: geser, perbesar, putar, cermin, dan terang.
+- Tombol kembali dan tutup di Pengaturan dan lembar lainnya.
+- Jarak bagian atas tidak lagi mepet dengan status bar.
